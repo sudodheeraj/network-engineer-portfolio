@@ -1,0 +1,75 @@
+ALEX CHEN
+Network Engineer & Cybersecurity Specialist
+
+CONTACT INFORMATION
+Email: alex.chen@email.com
+Phone: +1 (555) 123-4567
+Location: San Francisco, CA
+LinkedIn: linkedin.com/in/alexchen
+GitHub: github.com/alexchen
+
+PROFESSIONAL SUMMARY
+Experienced Network Engineer with 8+ years of expertise in designing, implementing, and securing enterprise networks. Specialized in cybersecurity, zero-trust architecture, and cloud security solutions. Proven track record of reducing security incidents by 75% and leading successful network infrastructure projects for Fortune 500 companies.
+
+TECHNICAL SKILLS
+• Network Engineering: Cisco IOS, OSPF, BGP, VLAN, VPN, Network Design
+• Security Technologies: SIEM, Firewalls, IDS/IPS, Endpoint Protection
+• Cloud Platforms: AWS, Azure, GCP, Cloud Security Architecture
+• Programming: Python, PowerShell, Bash Scripting, Network Automation
+• Certifications: CISSP, CCNA, CompTIA Security+, AWS Security Specialty
+
+PROFESSIONAL EXPERIENCE
+
+Senior Network Security Engineer | TechCorp Solutions | 2021 - Present
+• Designed and implemented zero-trust network architecture for 10,000+ users
+• Reduced security incidents by 75% through proactive monitoring and response
+• Led migration to cloud-native security solutions, saving $2M annually
+• Mentored team of 5 junior engineers and conducted security training sessions
+
+Network Security Specialist | SecureNet Systems | 2019 - 2021
+• Implemented comprehensive network segmentation reducing attack surface by 60%
+• Developed automated security monitoring scripts reducing response time by 80%
+• Led incident response for 15+ security events with zero data breaches
+• Established security policies and procedures adopted company-wide
+
+Network Engineer | DataFlow Technologies | 2017 - 2019
+• Designed and deployed network infrastructure for 3 new office locations
+• Optimized network performance resulting in 40% improvement in throughput
+• Implemented disaster recovery solutions with 99.9% uptime achievement
+• Collaborated with cross-functional teams on large-scale IT projects
+
+Junior Network Administrator | IT Solutions Inc. | 2016 - 2017
+• Managed day-to-day network operations for 500+ users
+• Resolved 200+ network-related tickets with 95% customer satisfaction
+• Assisted in network security assessments and vulnerability remediation
+• Gained hands-on experience with enterprise networking technologies
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2012 - 2016
+Specialization in Network Security and Cybersecurity
+
+Associate Degree in Network Administration
+Community College of Denver | 2010 - 2012
+Focus on Cisco networking and system administration
+
+CERTIFICATIONS
+• CISSP - Certified Information Systems Security Professional (ISC²) - 2023
+• CCNA - Cisco Certified Network Associate - 2022
+• CompTIA Security+ - 2021
+• AWS Certified Security - Specialty - 2023
+• CEH - Certified Ethical Hacker (EC-Council) - 2022
+• CISM - Certified Information Security Manager (ISACA) - 2023
+
+KEY PROJECTS
+• Network Security Scanner: Python-based vulnerability assessment tool
+• Zero Trust Architecture: AWS implementation with micro-segmentation
+• SIEM Dashboard: Real-time security monitoring platform
+• Network Automation Framework: Multi-vendor configuration management
+
+ACHIEVEMENTS
+• Led security architecture design for Fortune 500 company
+• Reduced security incidents by 75% through proactive measures
+• Certified in multiple cybersecurity frameworks and standards
+• Mentored junior engineers and conducted security training sessions
+• Published articles on network security best practices
